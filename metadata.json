@@ -1,0 +1,5 @@
+{
+  "name": "TubeLock",
+  "description": "A YouTube video player with a dedicated screen lock mode to prevent accidental touches during playback.",
+  "requestFramePermissions": []
+}
